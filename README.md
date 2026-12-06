@@ -28,3 +28,6 @@ A free Vercel deployment can use a `*.vercel.app` address. A possible project sl
 
 ## Adding or editing trips
 All past trips live in `content/trips.ts`. Copy an existing trip block, change the words, and add photos to `public/images/`. Each trip gets its own page automatically at `/trips/<slug>`. Set `hidden: true` to keep a draft off the site.
+
+## Admin page, prayer points and updates
+See `ADMIN.md`. Visit `/admin` after setup. Built-in fallbacks live in `content/prayer.ts` and `content/updates.ts`.

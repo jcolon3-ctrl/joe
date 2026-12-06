@@ -72,7 +72,7 @@ export const trips: Trip[] = [
     place: 'Norway · Local church ministry, worship, evangelism',
     date: 'MARCH 2026',
     summary: 'A week of laughter, tears, and conversations: a mix of practical work, evangelism, and worship ministry alongside YWAM.',
-    cover: '/images/Joe-norway.jpg',
+    cover: '/images/norway-snow.jpg',
     intro: 'It is unexplainable the things we have seen God do and is continuing to do in Norway. Our hearts are filled with laughter and tears from the many conversations we had. This trip was a beautiful mix of practical, to evangelism, to worship ministry. A few things I encountered and learned throughout this week:',
     sections: [
       { heading: '1. JohnAxel', text: 'This man blessed my heart. Even in the midst of a stutter he had since he was 10 years old, he never stopped praising the Lord. When he sang praises, he had no stutter. What a privilege it is to know that our God inhabits our praises. That nothing can stop us from giving Him the glory. The songs we sang with JohnAxel was “Jesus the Christ, The Son of God” which he made up and “Jesus loves me this I know, for the Bible tells me so”. He has encouraged me to always be in awareness of who our God is, to always give Him praise, and that nothing can stop us from giving God the glory at all times. Praise the Lamb!' },

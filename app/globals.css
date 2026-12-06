@@ -43,3 +43,24 @@
 .videos figure{margin:0}.videos video{display:block;width:100%;max-height:78vh;background:#000;object-fit:contain}
 .videos figcaption{font:11px 'DM Mono',monospace;letter-spacing:.1em;margin-top:8px;color:var(--rust)}
 .noCover{display:flex;height:100%;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:clamp(40px,6vw,64px);color:var(--gold);font-style:italic}
+.updateText{white-space:pre-line}
+.updatePhoto{display:block;max-width:100%;margin-top:16px}
+.prayBtn{margin-top:14px;font:13px 'DM Sans',sans-serif;padding:10px 16px;border:1px solid var(--gold);background:transparent;color:var(--cream);cursor:pointer}
+.prayBtn.on{background:var(--gold);color:var(--deep);cursor:default}
+.adminWrap{min-height:100vh;padding:5vw 6vw;background:var(--paper)}
+.adminCard{background:var(--cream);max-width:480px;margin:0 auto;padding:32px;display:flex;flex-direction:column;gap:16px}
+.adminCard.wide{max-width:860px}
+.adminCard h1{font-family:'Playfair Display',serif;margin:0}.adminCard h2{font-size:20px;margin:24px 0 8px}.adminCard h3{margin:4px 0}
+.adminCard label{font:11px 'DM Mono',monospace;letter-spacing:.1em;display:flex;flex-direction:column;gap:8px}
+.adminCard input[type=text],.adminCard input[type=password],.adminCard input:not([type]),.adminCard select,.adminCard textarea{font:16px 'DM Sans',sans-serif;padding:12px;border:1px solid var(--green);background:#fff;width:100%}
+.adminTop{display:flex;justify-content:space-between;align-items:center}
+.adminForm{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.adminBtn{font:12px 'DM Mono',monospace;letter-spacing:.1em;padding:14px 20px;background:var(--green);color:var(--cream);border:0;cursor:pointer;align-self:flex-start}
+.adminBtn.ghost{background:transparent;color:var(--green);border:1px solid var(--green)}
+.adminBtn:disabled{opacity:.5;cursor:not-allowed}
+.adminRow{display:flex;gap:16px;justify-content:space-between;align-items:flex-start;padding:16px 0;border-top:1px solid #cfc5b0}
+.adminRow.dim{opacity:.55}
+.adminRow p{margin:4px 0}
+.rowBtns{display:flex;flex-direction:column;gap:8px;min-width:96px}
+.rowBtns button{padding:8px 12px;border:1px solid var(--green);background:transparent;color:var(--green);cursor:pointer}
+@media(max-width:700px){.adminRow{flex-direction:column}.rowBtns{flex-direction:row}}

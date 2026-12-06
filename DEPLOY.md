@@ -27,10 +27,5 @@ npx vercel --prod
 - [ ] Read the Norway story once and fix any word the screenshots made me mistype
 - [ ] Only publish photos of children or other people you have permission to share
 
-## Turning on pledge saving (optional, after the site is live)
-The pledge form works without this. It shows the total and sends people to the official SEU link, but nothing is stored until you connect a database.
-1. Create a free project at supabase.com (under the authorized adult's account).
-2. Open **SQL Editor**, paste the contents of `supabase/schema.sql`, and run it. The table is locked so only your server can read it.
-3. In Supabase **Project Settings → API**, copy the Project URL and the `service_role` key.
-4. In Vercel **Project → Settings → Environment Variables**, add `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`, then redeploy.
-5. Never put the service role key in the code or share it. Pledges appear in Supabase **Table Editor → pledges**. Reminder emails come later with Resend.
+## Turning on the admin page, prayer points, updates and pledge saving
+Follow `ADMIN.md`. It covers the database, the four settings to add in Vercel, and how to sign in.
