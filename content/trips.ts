@@ -14,7 +14,9 @@ export type Trip = {
   sections?: { heading?: string; text: string }[]; // the story, in order
   photos?: { src: string; alt: string }[];
   // Short clips in public/videos/ use src. Long videos go on YouTube (Unlisted); paste just the video ID as youtube.
-  videos?: { src?: string; youtube?: string; poster?: string; caption?: string }[];
+  // featured: true shows the video right under the title and starts it playing (muted) when the page opens.
+  // src can also be a full web address of a video you host yourself.
+  videos?: { src?: string; youtube?: string; poster?: string; caption?: string; featured?: boolean }[];
   hidden?: boolean;      // true = not shown on the site yet
 };
 
@@ -62,7 +64,7 @@ export const trips: Trip[] = [
       { src: '/images/brazil-night-group.jpg', alt: 'An evening gathering with the team and the community' }
     ],
     videos: [
-      { youtube: '2uijMjQ7KbM', caption: 'Brazil recap' },
+      { youtube: '2uijMjQ7KbM', caption: 'Brazil recap', featured: true },
       { src: '/videos/brazil-night-1.mp4', poster: '/videos/brazil-night-1.jpg', caption: 'Worship and dancing together at night' },
       { src: '/videos/brazil-night-2.mp4', poster: '/videos/brazil-night-2.jpg', caption: 'Celebrating with the kids' },
       { src: '/videos/brazil-night-3.mp4', poster: '/videos/brazil-night-3.jpg', caption: 'The whole community joining in' }
@@ -111,7 +113,7 @@ export const trips: Trip[] = [
       { src: '/images/peru-preaching.jpg', alt: 'Sharing in a small group in Peru' }
     ],
     videos: [
-      { youtube: 'ik0abvheQqc', caption: 'Peru recap' },
+      { youtube: 'ik0abvheQqc', caption: 'Peru recap', featured: true },
       { src: '/videos/peru-2.mp4', poster: '/videos/peru-2.jpg', caption: 'Painting the big gate' },
       { src: '/videos/peru-3.mp4', poster: '/videos/peru-3.jpg', caption: 'Rolling fresh paint on the walls' },
       { src: '/videos/peru-4.mp4', poster: '/videos/peru-4.jpg', caption: 'Painting together, floor to ceiling' },
