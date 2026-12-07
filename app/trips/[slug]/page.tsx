@@ -19,7 +19,7 @@ export default function TripPage({ params }: { params: { slug: string } }) {
       {t.intro && <p className="storyIntro">{t.intro}</p>}
       {t.sections?.map((s, i) => <section key={i}>{s.heading && <h3>{s.heading}</h3>}{s.text && <p>{s.text}</p>}</section>)}
       {!!t.photos?.length && <div className="gallery">{t.photos.map(p => <img key={p.src} src={p.src} alt={p.alt} loading="lazy" />)}</div>}
-      {!!t.videos?.length && <div className="videos">{t.videos.map(v => <figure key={v.src}><video controls preload="none" playsInline poster={v.poster} src={v.src} />{v.caption && <figcaption>{v.caption}</figcaption>}</figure>)}</div>}
+      {!!t.videos?.length && <div className="videos">{t.videos.map(v => <figure key={v.youtube || v.src}>{v.youtube ? <div className="embed"><iframe src={`https://www.youtube-nocookie.com/embed/${v.youtube}`} title={v.caption || 'Video'} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen /></div> : <video controls preload="none" playsInline poster={v.poster} src={v.src} />}{v.caption && <figcaption>{v.caption}</figcaption>}</figure>)}</div>}
       <a className="cta storyBack" href="/#past">← MORE TRIPS</a>
     </article>
     <footer><a className="wordmark" href="/">JOE’S MISSION TRIPS<span>.</span></a><p>SAYING YES WHEREVER HE LEADS.</p><span>MISSIONS · STORIES</span></footer>

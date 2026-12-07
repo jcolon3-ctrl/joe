@@ -64,3 +64,4 @@
 .rowBtns{display:flex;flex-direction:column;gap:8px;min-width:96px}
 .rowBtns button{padding:8px 12px;border:1px solid var(--green);background:transparent;color:var(--green);cursor:pointer}
 @media(max-width:700px){.adminRow{flex-direction:column}.rowBtns{flex-direction:row}}
+.embed{position:relative;aspect-ratio:16/9;background:#000}.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}

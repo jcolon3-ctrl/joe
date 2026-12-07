@@ -13,7 +13,8 @@ export type Trip = {
   intro?: string;        // opening paragraph on the trip page
   sections?: { heading?: string; text: string }[]; // the story, in order
   photos?: { src: string; alt: string }[];
-  videos?: { src: string; poster?: string; caption?: string }[]; // short clips in public/videos/
+  // Short clips in public/videos/ use src. Long videos go on YouTube (Unlisted); paste just the video ID as youtube.
+  videos?: { src?: string; youtube?: string; poster?: string; caption?: string }[];
   hidden?: boolean;      // true = not shown on the site yet
 };
 
@@ -61,6 +62,7 @@ export const trips: Trip[] = [
       { src: '/images/brazil-night-group.jpg', alt: 'An evening gathering with the team and the community' }
     ],
     videos: [
+      { youtube: '2uijMjQ7KbM', caption: 'Brazil recap' },
       { src: '/videos/brazil-night-1.mp4', poster: '/videos/brazil-night-1.jpg', caption: 'Worship and dancing together at night' },
       { src: '/videos/brazil-night-2.mp4', poster: '/videos/brazil-night-2.jpg', caption: 'Celebrating with the kids' },
       { src: '/videos/brazil-night-3.mp4', poster: '/videos/brazil-night-3.jpg', caption: 'The whole community joining in' }
@@ -72,7 +74,7 @@ export const trips: Trip[] = [
     place: 'Norway · Local church ministry, worship, evangelism',
     date: 'MARCH 2026',
     summary: 'A week of laughter, tears, and conversations: a mix of practical work, evangelism, and worship ministry alongside YWAM.',
-    cover: '/images/Joe-norway.jpg',
+    cover: '/images/norway-snow.jpg',
     intro: 'It is unexplainable the things we have seen God do and is continuing to do in Norway. Our hearts are filled with laughter and tears from the many conversations we had. This trip was a beautiful mix of practical, to evangelism, to worship ministry. A few things I encountered and learned throughout this week:',
     sections: [
       { heading: '1. JohnAxel', text: 'This man blessed my heart. Even in the midst of a stutter he had since he was 10 years old, he never stopped praising the Lord. When he sang praises, he had no stutter. What a privilege it is to know that our God inhabits our praises. That nothing can stop us from giving Him the glory. The songs we sang with JohnAxel was “Jesus the Christ, The Son of God” which he made up and “Jesus loves me this I know, for the Bible tells me so”. He has encouraged me to always be in awareness of who our God is, to always give Him praise, and that nothing can stop us from giving God the glory at all times. Praise the Lamb!' },
@@ -109,6 +111,7 @@ export const trips: Trip[] = [
       { src: '/images/peru-preaching.jpg', alt: 'Sharing in a small group in Peru' }
     ],
     videos: [
+      { youtube: 'ik0abvheQqc', caption: 'Peru recap' },
       { src: '/videos/peru-2.mp4', poster: '/videos/peru-2.jpg', caption: 'Painting the big gate' },
       { src: '/videos/peru-3.mp4', poster: '/videos/peru-3.jpg', caption: 'Rolling fresh paint on the walls' },
       { src: '/videos/peru-4.mp4', poster: '/videos/peru-4.jpg', caption: 'Painting together, floor to ceiling' },
