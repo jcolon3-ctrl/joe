@@ -13,5 +13,5 @@ export async function GET(req: Request) {
       dbJson<any[]>('pledges?order=created_at.desc&limit=1000')
     ]);
     return Response.json({ dbReady: true, prayers, updates, pledges });
-  } catch { return Response.json({ error: 'Could not load data. Did you run the setup SQL?' }, { status: 502 }); }
+  } catch (e: any) { return Response.json({ error: `Could not load data (${e?.message || 'unknown error'}). Check the Supabase URL and key in Vercel, and that the setup SQL ran.` }, { status: 502 }); }
 }

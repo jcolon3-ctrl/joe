@@ -1,11 +1,11 @@
 import { guard } from '../../../../lib/auth';
-import { dbJson, dbReady } from '../../../../lib/db';
+import { baseUrl, dbJson, dbReady } from '../../../../lib/db';
 
 const UUID = /^[0-9a-f-]{36}$/i;
 const clean = (v: any, n: number) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
 // Only accept photos that came from this project's own storage.
 function okPhoto(u: any) {
-  return !u || (typeof u === 'string' && !!process.env.SUPABASE_URL && u.startsWith(`${process.env.SUPABASE_URL}/storage/v1/object/public/photos/`));
+  return !u || (typeof u === 'string' && !!baseUrl() && u.startsWith(`${baseUrl()}/storage/v1/object/public/photos/`));
 }
 
 export async function POST(req: Request) {
